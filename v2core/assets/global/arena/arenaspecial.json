@@ -1,6 +1,6 @@
 {
   "arena": "arenaspecial",
-  "source_bundle": "arenalevelmapgroup_assets_fabg_arenaspecial_e0aa34f3a3b9deb6f811ef5d1d54ba6d.bundle",
+  "source_bundle": "arenalevelmapgroup_assets_fabg_arenaspecial_88a231d9188712834e268f042b7ecd7c.bundle",
   "note": "Unity 坐标（左手系, Y-up, 米）",
   "covers": [
     {
@@ -2358,8 +2358,8 @@
   },
   "region": "global",
   "source": {
-    "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
+    "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
     "fileId": 5,
-    "sha256": "cfd700ed018f1a9928e72ef33b42c7cc84f2cc3f1563bf22ef8edae6fe888d75"
+    "sha256": "fc3bbdb7b53ae7fe055151d1e738dba7d09e43e987657c3648fc09e89994155e"
   }
 }

@@ -4921,7 +4921,7 @@
     },
     {
       "legacyId": 177,
-      "name": "芙萝拉",
+      "name": "芙罗拉",
       "gameCharacterId": "411",
       "assetName": "芙罗拉",
       "defaultVariant": "00",
@@ -6006,6 +6006,138 @@
             "avatar": "assets/immutable/avatar/c530_00.626a2c742d8e.webp",
             "half": "assets/immutable/half/c530_00.b2c9e0681973.webp",
             "full": "assets/immutable/full/c530_00.df95c276b316.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 234,
+      "name": "基里：眼花驯鹿",
+      "gameCharacterId": "034",
+      "assetName": "基里：眼花驯鹿",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c034_00.892c2122018b.webp",
+            "half": "assets/immutable/half/c034_00.c876a5190fb8.webp",
+            "full": "assets/immutable/full/c034_00.d7f2cb244148.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 235,
+      "name": "布蕾德：圣诞蛋糕",
+      "gameCharacterId": "522",
+      "assetName": "布蕾德：圣诞蛋糕",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c522_00.a5d0f4d7ab2c.webp",
+            "half": "assets/immutable/half/c522_00.3a979b5bdb0d.webp",
+            "full": "assets/immutable/full/c522_00.34d5d787d8dd.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 236,
+      "name": "舒格 珍藏",
+      "gameCharacterId": "140",
+      "assetName": "舒格",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c140_00.0f5f7974b68a.webp",
+            "half": "assets/immutable/half/c140_00.b01bd70db164.webp",
+            "full": "assets/immutable/full/c140_00.6ad17415fdd7.webp"
+          }
+        },
+        {
+          "variant": "01",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c140_01.6ccd4f39c0a9.webp",
+            "half": "assets/immutable/half/c140_01.b809fa02dd5d.webp",
+            "full": "assets/immutable/full/c140_01.1beecea8efcf.webp"
+          }
+        },
+        {
+          "variant": "02",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c140_02.3cfd2127a8cc.webp",
+            "half": "assets/immutable/half/c140_02.2a8f7342bce2.webp",
+            "full": "assets/immutable/full/c140_02.51bdbf1fc117.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 237,
+      "name": "潘托姆 珍藏",
+      "gameCharacterId": "580",
+      "assetName": "潘托姆",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c580_00.bcc24090c412.webp",
+            "half": "assets/immutable/half/c580_00.d53fac181e5e.webp",
+            "full": "assets/immutable/full/c580_00.13a22738fd00.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 238,
+      "name": "罗珊娜 珍藏",
+      "gameCharacterId": "280",
+      "assetName": "罗珊娜",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c280_00.aa0bac0d26ea.webp",
+            "half": "assets/immutable/half/c280_00.30e66ec840d2.webp",
+            "full": "assets/immutable/full/c280_00.fd301b0417e3.webp"
+          }
+        },
+        {
+          "variant": "01",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c280_01.e91f7d364ba8.webp",
+            "half": "assets/immutable/half/c280_01.ca01ac4a1057.webp",
+            "full": "assets/immutable/full/c280_01.84aea40f270f.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 239,
+      "name": "芙罗拉 珍藏",
+      "gameCharacterId": "411",
+      "assetName": "芙罗拉",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "avatar": "assets/immutable/avatar/c411_00.a4717d39bd99.webp",
+            "half": "assets/immutable/half/c411_00.2287174c35e3.webp",
+            "full": "assets/immutable/full/c411_00.90313577da11.webp"
           }
         }
       ],

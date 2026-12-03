@@ -6,58 +6,58 @@
  "note": "International projectile scripts and shot profiles; independent region collider and muzzle documents.",
  "sources": {
   "effect-spot-player_skill_library_assets_fx_c511_curve_l_01_c43d83430df266ab2b37af4cdee60c4f.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12026,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12126,
    "sha256": "e16a59c585803e3a1efd0f864d5bad398f704747673d142edeff5cd801f8eadc"
   },
   "effect-spot-player_skill_library_assets_fx_c511_curve_l_02_950634ebfac381a329512ee36ed89ca5.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12027,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12127,
    "sha256": "d396e1bc2ca23ae9995bd3d9f3f3f3fe275b287e42c79f04c43e20f2b71b1722"
   },
   "effect-spot-player_skill_library_assets_fx_c511_curve_l_03_395ccc42b726c51072c4f9e18f08e44b.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12028,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12128,
    "sha256": "80f8fd88702b729581e2439f8616f74fdc198891b023febb35455becd05d4b4d"
   },
   "effect-spot-player_skill_library_assets_fx_c511_curve_r_01_721f80214d1f4bdf631072003952b24d.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12029,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12129,
    "sha256": "afd9ae4f246aadaee59acfe2d093fbfe9ea004b217f5fd7bb9596e35db2e52ca"
   },
   "effect-spot-player_skill_library_assets_fx_c511_curve_r_02_a94fe834d8419594129a67885ba0a2d7.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12030,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12130,
    "sha256": "7856d25981bdf9767950e3b7aa073b01bc41e11d11850c727ebb9f1981c4f35d"
   },
   "effect-spot-player_skill_library_assets_fx_c511_curve_r_03_9be62852b4639d6443fe27d806eb89ea.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 12031,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 12131,
    "sha256": "81911ac7a9e2e87f84e5f98a63a4c08ff9a30cc736ddf230fdd12d7848c60b55"
   },
   "scriptabledata_assets_scriptabledata/effect/character/weapon/projectilescript/homingprojectile_default_c4c97c0294a6431a9d9709ad126e2a5a.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 19872,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 20067,
    "sha256": "e4bd93607dcb05d1ec8b6cf1631e27ec1a0f3a0b8fb0e6bcdcf87be438a1873d"
   },
   "scriptabledata_assets_scriptabledata/effect/character/weapon/projectilescript/homingprojectile_lv1_49ecf348ad9cac3f07aaed3e67478d56.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 19873,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 20068,
    "sha256": "924a27c53a36b8b0735b86be06a3a8184c2794713d49d451664cf3edbd2b447b"
   },
   "scriptabledata_assets_scriptabledata/effect/character/weapon/projectilescript/homingprojectile_lv2_33cd2850274b470b463d226c03f22515.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 19874,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 20069,
    "sha256": "a650da35e93b8e4666c14dec6fa17942ed72b7b2087dc4f3f1f0598b289e1a78"
   },
   "scriptabledata_assets_scriptabledata/effect/character/weapon/projectilescript/homingprojectile_lv3_47cbbdaac18e6c97a611a88d920ca7c9.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 19875,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 20070,
    "sha256": "2a9fe505ec53db64d38aa95e06ae8bf11cbe80f41aa0facbc8d85eece152fd9b"
   },
   "scriptabledata_assets_scriptabledata/effect/character/weapon/projectilescript/curveprojectile_lv1_452328f92a5354513f229ee304ac5623.bundle": {
-   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\unverified_20261030\\catalog_core.db",
-   "fileId": 19871,
+   "catalog": "F:\\MarvsWorkSpace\\NikkeData\\Data\\global\\decrypted\\catalog\\20261203\\catalog_core.db",
+   "fileId": 20066,
    "sha256": "25e9b4ee3f172e81f93aba147c776ae065752f402e876789d07e20c383424c66"
   }
  },
@@ -991,6 +991,24 @@
    "autoAccuracyEnd": 10,
    "autoAccuracyChangePershot": 0,
    "autoAccuracyChangeSpeed": 0
+  },
+  "34": {
+   "shotId": "1003401",
+   "preferTarget": 29,
+   "preferTargetArena": 0,
+   "preferTargetCondition": 0,
+   "radius": 0,
+   "radiusObject": 0,
+   "homingScript": "",
+   "fireType": 1,
+   "accuracyStart": 250,
+   "accuracyEnd": 10,
+   "accuracyChangePershot": 7,
+   "accuracyChangeSpeed": 150,
+   "autoAccuracyStart": 250,
+   "autoAccuracyEnd": 10,
+   "autoAccuracyChangePershot": 7,
+   "autoAccuracyChangeSpeed": 150
   },
   "40": {
    "shotId": "1004001",
@@ -4012,8 +4030,26 @@
    "autoAccuracyChangePershot": 0,
    "autoAccuracyChangeSpeed": 0
   },
+  "522": {
+   "shotId": "1052201",
+   "preferTarget": 8,
+   "preferTargetArena": 56,
+   "preferTargetCondition": 0,
+   "radius": 0,
+   "radiusObject": 0,
+   "homingScript": "",
+   "fireType": 1,
+   "accuracyStart": 10,
+   "accuracyEnd": 10,
+   "accuracyChangePershot": 0,
+   "accuracyChangeSpeed": 0,
+   "autoAccuracyStart": 10,
+   "autoAccuracyEnd": 10,
+   "autoAccuracyChangePershot": 0,
+   "autoAccuracyChangeSpeed": 0
+  },
   "530": {
-   "shotId": "1030201",
+   "shotId": "1053001",
    "fireType": 1,
    "radius": 0,
    "radiusObject": 0,
