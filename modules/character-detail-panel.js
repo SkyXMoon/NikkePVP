@@ -1,106 +1,105 @@
-import{calculateCharacterDetailCombatPower as A,getCharacterBaseStatItems as M,getCharacterWeaponStatItems as Z,setCharacterDetailPowerActiveCharacter as ee,setCharacterDetailStatsApi as te}from"./character-detail-stats.js?v=V1.80.1193";let f={};function ae(e={}){f=e||{},te({...e,renderCharacterDetailPanel:x})}function r(e){const o=f[e];if(typeof o!="function")throw new Error(`Missing character detail panel API: ${e}`);return o}function re(){return f.state||{}}function S(...e){return r("getCharacterEquipmentDetail")(...e)}function n(...e){return r("escapeHtml")(...e)}function c(...e){return r("localize")(...e)}function ne(...e){return r("isFavoriteCharacter")(...e)}function B(...e){return r("getCharacterDetailLevel")(...e)}function ie(...e){return r("getCharacterClassResearchKey")(...e)}function le(...e){return r("getCharacterCompanyResearchKey")(...e)}function R(...e){return r("getCharacterDetailCube")(...e)}function T(...e){return r("getCharacterCollectibleDetail")(...e)}function U(...e){return r("getCharacterBondLevel")(...e)}function H(...e){return r("getCharacterSkillLevels")(...e)}function K(...e){return r("getCharacterBreakthroughCoreDetail")(...e)}function oe(...e){return r("getCharacterDetailPortraitUrl")(...e)}function ce(...e){return r("getCharacterDetailPanel")(...e)}function N(...e){return r("getCharacterDisplayName")(...e)}function se(...e){return r("getRarityIconPath")(...e)}function _(...e){return r("getCharacterBreakthroughStarsMarkup")(...e)}function q(...e){return r("getCharacterDetailIconChip")(...e)}function ue(...e){return r("getDetailElementIcon")(...e)}function de(...e){return r("getDetailWeaponIcon")(...e)}function z(...e){return r("getCharacterDetailResearchChip")(...e)}function ge(...e){return r("getDetailClassIcon")(...e)}function V(...e){return r("getResearchLevel")(...e)}function pe(...e){return r("getDetailCompanyIcon")(...e)}function he(...e){return r("getDetailBurstIcon")(...e)}function F(...e){return r("getCharacterDetailCubeButtonContent")(...e)}function ve(...e){return r("getEquipmentAffixAt")(...e)}function fe(...e){return r("openResearchLevelModal")(...e)}function O(...e){return r("closeCharacterDetailPanel")(...e)}function be(...e){return r("openCollectibleModal")(...e)}function ye(...e){return r("openDetailCubeModal")(...e)}function Ce(...e){return r("openBondLevelModal")(...e)}function me(...e){return r("openCharacterLevelModal")(...e)}function $e(...e){return r("openBreakthroughCoreModal")(...e)}function Le(...e){return r("openAccountModal")(...e)}function ke(...e){return r("sanitizeCharacterSkillLevel")(...e)}function Se(...e){return r("saveCharacterSkillLevels")(...e)}function qe(...e){return r("openEquipmentLevelModal")(...e)}function v(...e){return r("markCharacterDetailPanelDirty")(...e)}function De(...e){return r("shareCharacterDetailImage")(...e)}function Ee(...e){return r("toggleFavoriteCharacter")(...e)}function we(...e){return r("renderCharacters")(...e)}function Pe(...e){return r("openCharacterEquipmentUploadModal")(...e)}function Ie(...e){return r("uploadCharacterEquipmentImage")(...e)}function j(...e){return r("scheduleCharacterDetailExportPreload")(...e)}async function W(...e){const o=f.ensureExternalEquipmentApiKeyBeforeUpload;return typeof o=="function"?o(...e):!0}function Ae(...e){const o=f.canEditThirdPartyCharacterData;return typeof o=="function"?!!o(...e):!0}function Me(...e){const o=f.showThirdPartyReadOnlyNotice;typeof o=="function"&&o(...e)}function Be(e,o){const d=S(o);M(o,d).forEach(s=>{const p=e.querySelector(`[data-detail-base-stat="${s.key}"] strong`);p&&(p.textContent=s.value)})}function C(e,o){const d=S(o),s=A(o,d),p=e.querySelector(".character-detail-combat-power"),g=p?.querySelector("strong");g&&(g.textContent=String(s)),p?.setAttribute("aria-label",c(`\u6218\u6597\u529B ${s}`,`Combat power ${s}`)),Be(e,o),j(o)}function Re(e,o){if(!e)return;e.dataset.lastCommittedValue=e.value||"";const d=()=>{const s=e.value||"";e.dataset.lastCommittedValue!==s&&(o(),e.dataset.lastCommittedValue=e.value||"")};e.addEventListener("change",d),e.addEventListener("blur",d),e.addEventListener("keydown",s=>{s.key==="Enter"&&(s.preventDefault(),d(),e.blur())})}function x(e){const o=S(e),d=String(e?.rarity||"SSR").trim().toLowerCase(),s=["r","sr","ssr"].includes(d)?`is-rarity-${d}`:"is-rarity-ssr",p=!!re().authSession?.accessToken,g=!Ae(),h=g?' data-third-party-read-only aria-disabled="true"':"",m=g?' data-third-party-read-only readonly aria-readonly="true"':"",D=ne(e),X=p?`<p class="character-detail-equipment-empty">${n(c("\u672A\u540C\u6B65\u88C5\u5907\u6570\u636E","Equipment data not synced"))}</p>`:`<div class="character-detail-equipment-empty character-detail-equipment-login-empty">
-        <span>${n(c("\u767B\u5F55\u540E\u53EF\u540C\u6B65\u88C5\u5907\u6570\u636E","Sign in to sync equipment data"))}</span>
-        <button class="character-detail-login-button" type="button" data-character-detail-login>${n(c("\u767B\u5F55","Sign in"))}</button>
-      </div>`,G=M(e,o),J=Z(e,o);ee(e);const $=A(e,o),L=B(),E=ie(e),w=le(e),P=R(e),b=T(e),Q=U(e),k=H(e),Y=K(e),I=oe(e),i=ce();i.__researchPowerHandler&&document.removeEventListener("nikke:character-detail-refresh",i.__researchPowerHandler),i.__researchPowerHandler=()=>{i.classList.contains("show")&&C(i,e)},document.addEventListener("nikke:character-detail-refresh",i.__researchPowerHandler),i.classList.remove("is-rarity-r","is-rarity-sr","is-rarity-ssr"),i.classList.add(s),i.classList.toggle("is-third-party-read-only",g),i.setAttribute("aria-label",e.name||N(e)),i.innerHTML=`
-    <div class="character-detail-portrait" style="${I?`background-image: url('${n(I)}');`:""}"></div>
+import{calculateCharacterDetailCombatPower as R,getCharacterBaseStatItems as T,getCharacterWeaponStatItems as te,setCharacterDetailPowerActiveCharacter as ae,setCharacterDetailStatsApi as re}from"./character-detail-stats.js?v=V1.80.1255";let v={};function ne(e={}){v=e||{},re({...e,renderCharacterDetailPanel:D})}function a(e){const i=v[e];if(typeof i!="function")throw new Error(`Missing character detail panel API: ${e}`);return i}function ie(){return v.state||{}}function S(...e){return a("getCharacterEquipmentDetail")(...e)}function r(...e){return a("escapeHtml")(...e)}function s(...e){return a("localize")(...e)}function le(...e){return a("isFavoriteCharacter")(...e)}function U(...e){return a("getCharacterDetailLevel")(...e)}function oe(...e){return a("getCharacterClassResearchKey")(...e)}function se(...e){return a("getCharacterCompanyResearchKey")(...e)}function H(...e){return a("getCharacterDetailCube")(...e)}function K(...e){return a("getCharacterCollectibleDetail")(...e)}function _(...e){return a("getCharacterBondLevel")(...e)}function x(...e){return a("getCharacterSkillLevels")(...e)}function z(...e){return a("getCharacterBreakthroughCoreDetail")(...e)}function ce(...e){return a("getCharacterDetailPortraitUrl")(...e)}function ue(...e){return a("getCharacterDetailPanel")(...e)}function N(...e){return a("getCharacterDisplayName")(...e)}function de(...e){return a("getRarityIconPath")(...e)}function F(...e){return a("getCharacterBreakthroughStarsMarkup")(...e)}function E(...e){return a("getCharacterDetailIconChip")(...e)}function ge(...e){return a("getDetailElementIcon")(...e)}function pe(...e){return a("getDetailWeaponIcon")(...e)}function O(...e){return a("getCharacterDetailResearchChip")(...e)}function he(...e){return a("getDetailClassIcon")(...e)}function V(...e){return a("getResearchLevel")(...e)}function fe(...e){return a("getDetailCompanyIcon")(...e)}function ve(...e){return a("getDetailBurstIcon")(...e)}function j(...e){return a("getCharacterDetailCubeButtonContent")(...e)}function be(...e){return a("getEquipmentAffixAt")(...e)}function ye(...e){return a("openResearchLevelModal")(...e)}function W(...e){return a("closeCharacterDetailPanel")(...e)}function Ce(...e){return a("openCollectibleModal")(...e)}function me(...e){return a("openDetailCubeModal")(...e)}function $e(...e){return a("openBondLevelModal")(...e)}function Le(...e){return a("openCharacterLevelModal")(...e)}function ke(...e){return a("openBreakthroughCoreModal")(...e)}function qe(...e){return a("openAccountModal")(...e)}function Se(...e){return a("sanitizeCharacterSkillLevel")(...e)}function Ee(...e){return a("saveCharacterSkillLevels")(...e)}function _e(...e){return a("openEquipmentLevelModal")(...e)}function De(...e){return a("openEquipmentEditModal")(...e)}function b(...e){return a("markCharacterDetailPanelDirty")(...e)}function we(...e){return a("shareCharacterDetailImage")(...e)}function Pe(...e){return a("toggleFavoriteCharacter")(...e)}function Ie(...e){return a("renderCharacters")(...e)}function Ae(...e){return a("openCharacterEquipmentUploadModal")(...e)}function Me(...e){return a("uploadCharacterEquipmentImage")(...e)}function X(...e){return a("scheduleCharacterDetailExportPreload")(...e)}async function G(...e){const i=v.ensureExternalEquipmentApiKeyBeforeUpload;return typeof i=="function"?i(...e):!0}function Be(...e){const i=v.canEditThirdPartyCharacterData;return typeof i=="function"?!!i(...e):!0}function Re(...e){const i=v.showThirdPartyReadOnlyNotice;typeof i=="function"&&i(...e)}function Te(e){return Array.from({length:3},(i,u)=>be(e.affixes,u)).map(i=>i?`
+        <div class="character-detail-affix${i.highlight?" is-highlight":""}${i.highlightLevel?` is-tier-${r(i.highlightLevel)}`:""}">
+          <span>${r(i.name)}</span>
+          <strong>${r(i.value)}</strong>
+        </div>
+      `:`
+        <div class="character-detail-affix is-empty">${r(e.emptyText||s("\u672A\u83B7\u5F97\u6548\u679C","Effect not acquired"))}</div>
+      `).join("")}function Ue(e,i){const u=S(i);T(i,u).forEach(c=>{const p=e.querySelector(`[data-detail-base-stat="${c.key}"] strong`);p&&(p.textContent=c.value)})}function m(e,i){const u=S(i),c=R(i,u),p=e.querySelector(".character-detail-combat-power"),g=p?.querySelector("strong");g&&(g.textContent=String(c)),p?.setAttribute("aria-label",s(`\u6218\u6597\u529B ${c}`,`Combat power ${c}`)),Ue(e,i),X(i)}function He(e,i){if(!e)return;e.dataset.lastCommittedValue=e.value||"";const u=()=>{const c=e.value||"";e.dataset.lastCommittedValue!==c&&(i(),e.dataset.lastCommittedValue=e.value||"")};e.addEventListener("change",u),e.addEventListener("blur",u),e.addEventListener("keydown",c=>{c.key==="Enter"&&(c.preventDefault(),u(),e.blur())})}function D(e){const i=S(e),u=String(e?.rarity||"SSR").trim().toLowerCase(),c=["r","sr","ssr"].includes(u)?`is-rarity-${u}`:"is-rarity-ssr",p=!!ie().authSession?.accessToken,g=!Be(),h=g?' data-third-party-read-only aria-disabled="true"':"",$=g?' data-third-party-read-only readonly aria-readonly="true"':"",w=le(e),J=p?`<p class="character-detail-equipment-empty">${r(s("\u672A\u540C\u6B65\u88C5\u5907\u6570\u636E","Equipment data not synced"))}</p>`:`<div class="character-detail-equipment-empty character-detail-equipment-login-empty">
+        <span>${r(s("\u767B\u5F55\u540E\u53EF\u540C\u6B65\u88C5\u5907\u6570\u636E","Sign in to sync equipment data"))}</span>
+        <button class="character-detail-login-button" type="button" data-character-detail-login>${r(s("\u767B\u5F55","Sign in"))}</button>
+      </div>`,Q=T(e,i),Y=te(e,i);ae(e);const L=R(e,i),k=U(),P=oe(e),I=se(e),A=H(e),y=K(e),Z=_(e),q=x(e),ee=z(e),M=ce(e),l=ue();l.__researchPowerHandler&&document.removeEventListener("nikke:character-detail-refresh",l.__researchPowerHandler),l.__researchPowerHandler=()=>{l.classList.contains("show")&&m(l,e)},document.addEventListener("nikke:character-detail-refresh",l.__researchPowerHandler),l.classList.remove("is-rarity-r","is-rarity-sr","is-rarity-ssr"),l.classList.add(c),l.classList.toggle("is-third-party-read-only",g),l.setAttribute("aria-label",e.name||N(e)),l.innerHTML=`
+    <div class="character-detail-portrait" style="${M?`background-image: url('${r(M)}');`:""}"></div>
     <div class="character-detail-scrim"></div>
     <div class="character-detail-content">
       <header class="character-detail-header">
         <div class="character-detail-title-block">
           <div class="character-detail-name-row">
-            <strong><img src="${n(se(e))}" alt="${n(e.rarity||"SSR")}" loading="lazy" />${n(e.name||N(e))}</strong>
-            <button class="character-detail-breakthrough-stars" type="button" data-breakthrough-core-trigger aria-label="${n(c("\u8BBE\u7F6E\u7A81\u7834\u4E0E\u6838\u5FC3\u5F3A\u5316","Set breakthrough and core enhancement"))}"${h}>${_(Y)}</button>
+            <strong><img src="${r(de(e))}" alt="${r(e.rarity||"SSR")}" loading="lazy" />${r(e.name||N(e))}</strong>
+            <button class="character-detail-breakthrough-stars" type="button" data-breakthrough-core-trigger aria-label="${r(s("\u8BBE\u7F6E\u7A81\u7834\u4E0E\u6838\u5FC3\u5F3A\u5316","Set breakthrough and core enhancement"))}"${h}>${F(ee)}</button>
           </div>
         </div>
-        <button class="character-detail-close" type="button" data-character-detail-close aria-label="${n(c("\u5173\u95ED\u8BE6\u60C5","Close details"))}">X</button>
-        <button class="character-detail-level" type="button" data-character-level-trigger aria-label="${n(c(`\u8BBE\u7F6E\u7B49\u7EA7 ${L}`,`Set level ${L}`))}"${h}>
-          <span>LV.</span><strong>${n(L)}</strong>
+        <button class="character-detail-close" type="button" data-character-detail-close aria-label="${r(s("\u5173\u95ED\u8BE6\u60C5","Close details"))}">X</button>
+        <button class="character-detail-level" type="button" data-character-level-trigger aria-label="${r(s(`\u8BBE\u7F6E\u7B49\u7EA7 ${k}`,`Set level ${k}`))}"${h}>
+          <span>LV.</span><strong>${r(k)}</strong>
         </button>
       </header>
       <div class="character-detail-icons">
         <div class="character-detail-icon-list">
-          ${q(ue(e),e.element||"-","is-plain")}
-          ${q(de(e),e.weapon||"-")}
-          ${z(ge(e),e.classType||"-",E,V(E),g)}
-          ${z(pe(e),e.company||"-",w,V(w),g)}
-          ${q(he(e),e.burstStage||"-","is-plain")}
+          ${E(ge(e),e.element||"-","is-plain")}
+          ${E(pe(e),e.weapon||"-")}
+          ${O(he(e),e.classType||"-",P,V(P),g)}
+          ${O(fe(e),e.company||"-",I,V(I),g)}
+          ${E(ve(e),e.burstStage||"-","is-plain")}
         </div>
-        <div class="character-detail-combat-power" aria-label="${n(c(`\u6218\u6597\u529B ${$}`,`Combat power ${$}`))}">
-          <span>${n(c("\u6218\u6597\u529B","Power"))}</span>
-          <strong>${n(String($))}</strong>
+        <div class="character-detail-combat-power" aria-label="${r(s(`\u6218\u6597\u529B ${L}`,`Combat power ${L}`))}">
+          <span>${r(s("\u6218\u6597\u529B","Power"))}</span>
+          <strong>${r(String(L))}</strong>
         </div>
       </div>
       <section class="character-detail-base-stat-grid">
-        ${G.map(t=>`
-              <div class="character-detail-stat is-base-stat" data-detail-base-stat="${n(t.key)}">
-                <span>${n(t.label)}</span>
-                <strong>${n(t.value)}</strong>
+        ${Q.map(t=>`
+              <div class="character-detail-stat is-base-stat" data-detail-base-stat="${r(t.key)}">
+                <span>${r(t.label)}</span>
+                <strong>${r(t.value)}</strong>
               </div>
             `).join("")}
       </section>
       <section class="character-detail-weapon-stat-grid">
-        ${J.map(t=>`
+        ${Y.map(t=>`
               <div class="character-detail-stat">
-                <span>${n(t.label)}${t.bonus?`<em>${n(t.bonus)}</em>`:""}</span>
-                <strong>${n(t.value)}</strong>
+                <span>${r(t.label)}${t.bonus?`<em>${r(t.bonus)}</em>`:""}</span>
+                <strong>${r(t.value)}</strong>
               </div>
             `).join("")}
       </section>
       <section class="character-detail-power-row">
-        <button class="character-detail-cube${P.level>0?" has-cube-icon":""}" type="button" data-detail-cube-trigger${h}>
-          ${F(P)}
+        <button class="character-detail-cube${A.level>0?" has-cube-icon":""}" type="button" data-detail-cube-trigger${h}>
+          ${j(A)}
         </button>
-        <button class="character-detail-collectible ${`is-${String(b.rarity||"R").toLowerCase()}`}" type="button" data-collectible-trigger${h}>
-          <img src="${n(b.icon)}" alt="" aria-hidden="true" loading="lazy" />
-          <span>${n(b.name)}</span>
-          <strong class="${`is-${String(b.rarity||"R").toLowerCase()}`}">${n(`Lv.${b.level}`)}</strong>
+        <button class="character-detail-collectible ${`is-${String(y.rarity||"R").toLowerCase()}`}" type="button" data-collectible-trigger${h}>
+          <img src="${r(y.icon)}" alt="" aria-hidden="true" loading="lazy" />
+          <span>${r(y.name)}</span>
+          <strong class="${`is-${String(y.rarity||"R").toLowerCase()}`}">${r(`Lv.${y.level}`)}</strong>
         </button>
         
       </section>
-      <section class="character-detail-skill-row" aria-label="${n(c("\u6280\u80FD\u7B49\u7EA7","Skill levels"))}">
+      <section class="character-detail-skill-row" aria-label="${r(s("\u6280\u80FD\u7B49\u7EA7","Skill levels"))}">
         <label>
-          <span>${n(c("1\u6280\u80FD","Skill 1"))}</span>
-          <input type="number" min="1" max="10" step="1" value="${n(k.skill1)}" data-skill-level-input="skill1"${m} />
+          <span>${r(s("1\u6280\u80FD","Skill 1"))}</span>
+          <input type="number" min="1" max="10" step="1" value="${r(q.skill1)}" data-skill-level-input="skill1"${$} />
         </label>
         <label>
-          <span>${n(c("2\u6280\u80FD","Skill 2"))}</span>
-          <input type="number" min="1" max="10" step="1" value="${n(k.skill2)}" data-skill-level-input="skill2"${m} />
+          <span>${r(s("2\u6280\u80FD","Skill 2"))}</span>
+          <input type="number" min="1" max="10" step="1" value="${r(q.skill2)}" data-skill-level-input="skill2"${$} />
         </label>
         <label>
-          <span>${n(c("\u7206\u88C2\u6280\u80FD","Burst skill"))}</span>
-          <input type="number" min="1" max="10" step="1" value="${n(k.burst)}" data-skill-level-input="burst"${m} />
+          <span>${r(s("\u7206\u88C2\u6280\u80FD","Burst skill"))}</span>
+          <input type="number" min="1" max="10" step="1" value="${r(q.burst)}" data-skill-level-input="burst"${$} />
         </label>
         <button class="character-detail-bond" type="button" data-bond-level-trigger${h}>
-          <span>${n(c("\u597D\u611F","Bond"))}</span>
-          <strong>${n(`Lv.${Q}`)}</strong>
+          <span>${r(s("\u597D\u611F","Bond"))}</span>
+          <strong>${r(`Lv.${Z}`)}</strong>
         </button>
       </section>
       <section class="character-detail-equipment-grid">
-        ${o.length?o.map(t=>`
-              <article class="character-detail-equipment-card">
-                <button class="character-detail-equipment-icon" type="button" data-equipment-level-trigger="${n(t.part)}" aria-label="${n(c(`\u8BBE\u7F6E${t.slot}\u7B49\u7EA7`,`Set ${t.slot} level`))}"${h}>
-                  <img src="${n(t.icon)}" alt="${n(t.slot)}" loading="lazy" />
-                  <small>LV.${n(t.level)}</small>
-                </button>
-                <div class="character-detail-affixes">
-                  ${Array.from({length:3},(a,l)=>ve(t.affixes,l)).map(a=>a?`
-                          <div class="character-detail-affix${a.highlight?" is-highlight":""}${a.highlightLevel?` is-tier-${n(a.highlightLevel)}`:""}">
-                            <span>${n(a.name)}</span>
-                            <strong>${n(a.value)}</strong>
-                            <em>${a.tier==="-"?"":`${n(a.tier)}${n(c("\u9636"," tier"))}`}</em>
-                          </div>
-                        `:`
-                          <div class="character-detail-affix is-empty">${n(t.emptyText||c("\u672A\u83B7\u5F97\u6548\u679C","Effect not acquired"))}</div>
-                        `).join("")}
+        ${i.length?i.map(t=>`
+              <article class="character-detail-equipment-card" data-equipment-edit-trigger="${r(t.part)}" role="button" tabindex="0" aria-label="${r(s(`\u7F16\u8F91${t.slot}\u7B49\u7EA7\u4E0E\u8BCD\u6761`,`Edit ${t.slot} level and affixes`))}"${h}>
+                <div class="character-detail-equipment-icon">
+                  <img src="${r(t.icon)}" alt="${r(t.slot)}" loading="lazy" />
+                  <small>LV.${r(t.level)}</small>
+                </div>
+                <div class="character-detail-affixes" data-equipment-affixes="${r(t.part)}">
+                  ${Te(t)}
                 </div>
               </article>
-              `).join(""):X}
+              `).join(""):J}
       </section>
       <div class="character-detail-share-row">
-        <button class="character-detail-share-button character-detail-favorite-button${D?" is-favorite":""}" type="button" data-character-detail-favorite>${n(D?c("\u53D6\u6D88\u6536\u85CF","Unfavorite"):c("\u52A0\u5165\u6536\u85CF","Add favorite"))}</button>
-        <button class="character-detail-share-button" type="button" data-character-detail-share>${c("\u5206\u4EAB\u56FE\u7247","Share image")}</button>
-        <button class="character-detail-share-button" type="button" data-character-equipment-upload${h}>${c("\u4E0A\u4F20\u88C5\u5907\u56FE","Upload equipment")}</button>
+        <button class="character-detail-share-button character-detail-favorite-button${w?" is-favorite":""}" type="button" data-character-detail-favorite>${r(w?s("\u53D6\u6D88\u6536\u85CF","Unfavorite"):s("\u52A0\u5165\u6536\u85CF","Add favorite"))}</button>
+        <button class="character-detail-share-button" type="button" data-character-detail-share>${s("\u5206\u4EAB\u56FE\u7247","Share image")}</button>
+        <button class="character-detail-share-button" type="button" data-character-equipment-upload${h}>${s("\u4E0A\u4F20\u88C5\u5907\u56FE","Upload equipment")}</button>
         <input class="character-detail-equipment-upload-input" type="file" accept="image/*" data-character-equipment-file multiple hidden />
       </div>
     </div>
-  `,g&&i.querySelectorAll("[data-third-party-read-only]").forEach(t=>{const a=l=>{l.type==="keydown"&&["Tab","Shift","Control","Alt","Meta"].includes(l.key)||(l.preventDefault(),l.stopImmediatePropagation(),Me())};t.addEventListener("click",a,!0),t.matches("input")&&(t.addEventListener("keydown",a,!0),t.addEventListener("beforeinput",a,!0),t.addEventListener("paste",a,!0),t.addEventListener("drop",a,!0))}),i.querySelectorAll("[data-research-level-trigger]").forEach(t=>{t.addEventListener("click",fe)}),i.querySelector("[data-character-detail-close]")?.addEventListener("click",t=>{t.stopPropagation(),O()}),i.querySelector("[data-collectible-trigger]")?.addEventListener("click",()=>{const t=T(e);be(e,a=>{const l=i.querySelector("[data-collectible-trigger]"),u=i.querySelector("[data-collectible-trigger] strong");l?.classList.toggle("is-sr",a.rarity==="SR"),l?.classList.toggle("is-r",a.rarity!=="SR"),u&&(u.className=a.rarity==="SR"?"is-sr":"is-r",u.innerHTML=`${n(`Lv.${a.level}`)}`),(t?.rarity!==a.rarity||t?.level!==a.level)&&v()})}),i.querySelector("[data-detail-cube-trigger]")?.addEventListener("click",()=>{const t=R(e);ye(e,a=>{const l=i.querySelector("[data-detail-cube-trigger]");l&&(l.classList.toggle("has-cube-icon",a.level>0),l.innerHTML=F(a)),(t?.level!==a.level||t?.rarity!==a.rarity)&&v()})}),i.querySelector("[data-bond-level-trigger]")?.addEventListener("click",()=>{const t=U(e);Ce(e,a=>{const l=i.querySelector("[data-bond-level-trigger] strong");l&&(l.textContent=`Lv.${a}`),t!==a&&v(),C(i,e)})}),i.querySelector("[data-character-level-trigger]")?.addEventListener("click",()=>{const t=B();me(a=>{const l=i.querySelector("[data-character-level-trigger]"),u=l?.querySelector("strong");u&&(u.textContent=String(a)),t!==a&&v(),l?.setAttribute("aria-label",c(`\u8BBE\u7F6E\u7B49\u7EA7 ${a}`,`Set level ${a}`)),C(i,e)})}),i.querySelector("[data-breakthrough-core-trigger]")?.addEventListener("click",()=>{const t=K(e);$e(e,a=>{const l=i.querySelector("[data-breakthrough-core-trigger]");l&&(l.innerHTML=_(a)),(t?.breakthroughCount!==a?.breakthroughCount||t?.coreEnhanceLevel!==a?.coreEnhanceLevel)&&v(),C(i,e)})}),i.querySelector("[data-character-detail-login]")?.addEventListener("click",t=>{t.stopPropagation(),O(),Le("login")}),i.querySelectorAll("[data-skill-level-input]").forEach(t=>{Re(t,()=>{const a=H(e),l=t.dataset.skillLevelInput,u=ke(t.value);a[l]!==u&&(a[l]=u,Se(e,a),v()),t.value=String(a[t.dataset.skillLevelInput]),C(i,e)})}),i.querySelectorAll("[data-equipment-level-trigger]").forEach(t=>{t.addEventListener("click",()=>{const a=o.find(l=>l.part===t.dataset.equipmentLevelTrigger);a&&qe(e,a,l=>{const u=t.querySelector("small");u&&(u.textContent=`LV.${l}`),a.level!==l&&v()})})}),i.querySelector("[data-character-detail-share]")?.addEventListener("click",()=>De(e)),i.querySelector("[data-character-detail-favorite]")?.addEventListener("click",t=>{const a=t.currentTarget,l=Ee(e);a.classList.toggle("is-favorite",l),a.textContent=l?c("\u53D6\u6D88\u6536\u85CF","Unfavorite"):c("\u52A0\u5165\u6536\u85CF","Add favorite"),we()});const y=i.querySelector("[data-character-equipment-file]");return i.querySelector("[data-character-equipment-upload]")?.addEventListener("click",async()=>{await W()&&Pe(e,y)}),y?.addEventListener("change",async()=>{if(!document.querySelector(".character-equipment-upload-backdrop")){if(!await W()){y&&(y.value="");return}Ie(e,y)}}),j(e),i}export{x as renderCharacterDetailPanel,ae as setCharacterDetailPanelApi};
+  `,g&&l.querySelectorAll("[data-third-party-read-only]").forEach(t=>{const n=o=>{o.type==="keydown"&&["Tab","Shift","Control","Alt","Meta"].includes(o.key)||(o.preventDefault(),o.stopImmediatePropagation(),Re())};t.addEventListener("click",n,!0),t.matches("input")&&(t.addEventListener("keydown",n,!0),t.addEventListener("beforeinput",n,!0),t.addEventListener("paste",n,!0),t.addEventListener("drop",n,!0))}),l.querySelectorAll("[data-research-level-trigger]").forEach(t=>{t.addEventListener("click",ye)}),l.querySelector("[data-character-detail-close]")?.addEventListener("click",t=>{t.stopPropagation(),W()}),l.querySelector("[data-collectible-trigger]")?.addEventListener("click",()=>{const t=K(e);Ce(e,n=>{const o=l.querySelector("[data-collectible-trigger]"),d=`is-${String(n.rarity||"R").toLowerCase()}`;if(o){o.classList.remove("is-r","is-sr","is-ssr"),o.classList.add(d);const B=o.querySelector("img");B&&n.icon&&(B.src=n.icon)}const f=o?.querySelector("strong");f&&(f.classList.remove("is-r","is-sr","is-ssr"),f.classList.add(d),f.textContent=`Lv.${n.level}`),(t?.rarity!==n.rarity||t?.level!==n.level)&&b()})}),l.querySelector("[data-detail-cube-trigger]")?.addEventListener("click",()=>{const t=H(e);me(e,n=>{const o=l.querySelector("[data-detail-cube-trigger]");o&&(o.classList.toggle("has-cube-icon",n.level>0),o.innerHTML=j(n)),(t?.level!==n.level||t?.rarity!==n.rarity)&&b()})}),l.querySelector("[data-bond-level-trigger]")?.addEventListener("click",()=>{const t=_(e);$e(e,n=>{const o=l.querySelector("[data-bond-level-trigger] strong");o&&(o.textContent=`Lv.${n}`),t!==n&&b(),m(l,e)})}),l.querySelector("[data-character-level-trigger]")?.addEventListener("click",()=>{const t=U();Le(n=>{const o=l.querySelector("[data-character-level-trigger]"),d=o?.querySelector("strong");d&&(d.textContent=String(n)),t!==n&&b(),o?.setAttribute("aria-label",s(`\u8BBE\u7F6E\u7B49\u7EA7 ${n}`,`Set level ${n}`)),m(l,e)})}),l.querySelector("[data-breakthrough-core-trigger]")?.addEventListener("click",()=>{const t=z(e);ke(e,n=>{const o=l.querySelector("[data-breakthrough-core-trigger]");o&&(o.innerHTML=F(n)),(t?.breakthroughCount!==n?.breakthroughCount||t?.coreEnhanceLevel!==n?.coreEnhanceLevel)&&b(),m(l,e)})}),l.querySelector("[data-character-detail-login]")?.addEventListener("click",t=>{t.stopPropagation(),W(),qe("login")}),l.querySelectorAll("[data-skill-level-input]").forEach(t=>{He(t,()=>{const n=x(e),o=t.dataset.skillLevelInput,d=Se(t.value);n[o]!==d&&(n[o]=d,Ee(e,n),b()),t.value=String(n[t.dataset.skillLevelInput]),m(l,e)})}),l.querySelectorAll("[data-equipment-edit-trigger]").forEach(t=>{const n=()=>{const o=t.dataset.equipmentEditTrigger,d=i.find(f=>f.part===o);d&&De(e,d,()=>D(e))};t.addEventListener("click",n),t.addEventListener("keydown",o=>{o.key!=="Enter"&&o.key!==" "||(o.preventDefault(),n())})}),l.querySelector("[data-character-detail-share]")?.addEventListener("click",()=>we(e)),l.querySelector("[data-character-detail-favorite]")?.addEventListener("click",t=>{const n=t.currentTarget,o=Pe(e);n.classList.toggle("is-favorite",o),n.textContent=o?s("\u53D6\u6D88\u6536\u85CF","Unfavorite"):s("\u52A0\u5165\u6536\u85CF","Add favorite"),Ie()});const C=l.querySelector("[data-character-equipment-file]");return l.querySelector("[data-character-equipment-upload]")?.addEventListener("click",async()=>{await G()&&Ae(e,C)}),C?.addEventListener("change",async()=>{if(!document.querySelector(".character-equipment-upload-backdrop")){if(!await G()){C&&(C.value="");return}Me(e,C)}}),X(e),l}export{D as renderCharacterDetailPanel,ne as setCharacterDetailPanelApi};
