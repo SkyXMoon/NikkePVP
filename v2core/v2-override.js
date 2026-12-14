@@ -185,11 +185,19 @@
     const flightFrames = row.firstHitRel != null && row.firstFireRel != null
       ? (row.firstHitRel - row.firstFireRel) * 2
       : base.projectileFlightFrames;
+    // 导出的 firstHitRel 只跑了 A1（镜像对阵里最远的一对）；站在别的槽位弹道更短。
+    // V2 自己不算距离，就把 V1 的站位档位（同样是 P1 基准）平移过来，
+    // 否则所有位置首发同一帧，P5 的站位优势在 V2 下完全消失。
+    const slotAdjust = typeof globalThis.getRlProjectileFlightFrames === 'function'
+      && Number.isFinite(Number(base.projectileFlightFrames))
+      ? Number(base.projectileFlightFrames) - Number(globalThis.getRlProjectileFlightFrames(character, 0, teamKey))
+      : 0;
     return Object.assign({}, base, {
       chargeFrames: r.frames,
       baseChargeFrames: r.frames,
-      firstFrame: row.firstHitRel == null ? base.firstFrame : row.firstHitRel * 2 + r.delta,
+      firstFrame: (row.firstHitRel == null ? base.firstFrame : row.firstHitRel * 2 + r.delta) + slotAdjust,
       projectileFlightFrames: flightFrames,
+      v2SlotFlightAdjust: slotAdjust,
       interval: r.row.intervalTicks ? r.row.intervalTicks * 2 + r.delta : base.interval,
       baseIntervalFrames: r.row.intervalTicks ? r.row.intervalTicks * 2 + r.delta : base.baseIntervalFrames,
       v2Charge: true,
