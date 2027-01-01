@@ -3305,6 +3305,14 @@
             "half": "assets/immutable/half/c620_00.cf503faf0bf8.webp",
             "avatar": "assets/immutable/avatar/c620_00.7dcee06b1c75.webp"
           }
+        },
+        {
+          "variant": "01",
+          "assets": {
+            "full": "assets/immutable/full/c620_01.2b9b14769b35.webp",
+            "half": "assets/immutable/half/c620_01.83d88d5f121a.webp",
+            "avatar": "assets/immutable/avatar/c620_01.9a2d5ba67774.webp"
+          }
         }
       ],
       "favoriteItemScenes": []
@@ -6097,6 +6105,14 @@
             "half": "assets/immutable/half/c104_00.0f245d9b42f6.webp",
             "avatar": "assets/immutable/avatar/c104_00.3dd1dac16f55.webp"
           }
+        },
+        {
+          "variant": "01",
+          "assets": {
+            "full": "assets/immutable/full/c104_01.24da28cde703.webp",
+            "half": "assets/immutable/half/c104_01.9b546fe4d4da.webp",
+            "avatar": "assets/immutable/avatar/c104_01.8e9fc17424cf.webp"
+          }
         }
       ],
       "favoriteItemScenes": []
@@ -6430,6 +6446,50 @@
           }
         }
       ]
+    },
+    {
+      "legacyId": 240,
+      "name": "爱莉",
+      "gameCharacterId": "440",
+      "assetName": "爱莉",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "full": "assets/immutable/full/c440_00.dcc6efcf9e25.webp",
+            "half": "assets/immutable/half/c440_00.afe6ec7d94dd.webp",
+            "avatar": "assets/immutable/avatar/c440_00.5c5891b9bd4d.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
+    },
+    {
+      "legacyId": 241,
+      "name": "桃乐丝：女神",
+      "gameCharacterId": "474",
+      "assetName": "桃乐丝：女神",
+      "defaultVariant": "00",
+      "variants": [
+        {
+          "variant": "00",
+          "assets": {
+            "full": "assets/immutable/full/c474_00.799a9c6d159a.webp",
+            "half": "assets/immutable/half/c474_00.f0540aa8b2ec.webp",
+            "avatar": "assets/immutable/avatar/c474_00.144afec79b79.webp"
+          }
+        },
+        {
+          "variant": "01",
+          "assets": {
+            "full": "assets/immutable/full/c474_01.84420ff4f5d2.webp",
+            "half": "assets/immutable/half/c474_01.00aa7e404ba5.webp",
+            "avatar": "assets/immutable/avatar/c474_01.2a432085f1ca.webp"
+          }
+        }
+      ],
+      "favoriteItemScenes": []
     }
   ],
   "unresolved": []
